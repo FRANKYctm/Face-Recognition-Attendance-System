@@ -1,0 +1,48 @@
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Conda and virtual environments
+.venv/
+venv/
+env/
+attendance_system_env/
+
+# Private face recognition data
+known_faces/
+faces/
+encodings/
+
+# Student attendance records
+attendance.xlsx
+attendance.xls
+attendance.csv
+students.db
+students.sqlite
+students.sqlite3
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Private information
+.env
+*.key
+*.pem
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Unnecessary system files
+Thumbs.db
+.DS_Store
+
+# Jupyter notebooks (review before publishing)
+*.ipynb
+
+# Personal or unrelated images
+WhatsApp Image*
+
+# Large pretrained model
+shape_predictor_68_face_landmarks.dat
